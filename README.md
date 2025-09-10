@@ -51,3 +51,4 @@ SSR is enabled by default. You can [disable it](https://vike.dev/ssr) for all yo
 
 You can enable/disable [HTML streaming](https://vike.dev/stream) for all your pages, or only for some pages while still using it for others.
 
+# my-vike-vercel-test
